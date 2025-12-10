@@ -1,0 +1,6 @@
+streamlit
+langchain
+pypdf # For loading PDF files
+faiss-cpu # Vector store
+sentence-transformers # For HuggingFace embeddings
+python-dotenv
